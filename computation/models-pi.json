@@ -1,0 +1,86 @@
+{
+  "claude-haiku-5-5": {
+    "displayname": "Claude Haiku 5.5",
+    "creator": "Anthropic",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "claude-haiku-5-5.svg"
+  },
+  "deepseek-v4-pro": {
+    "displayname": "DeepSeek V4 Pro",
+    "creator": "DeepSeek",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "deepseek-v4-pro.svg"
+  },
+  "gemini-4-argon": {
+    "displayname": "Gemini 4 Argon",
+    "creator": "Google DeepMind",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "gemini-4-argon.svg"
+  },
+  "glm-5.3": {
+    "displayname": "GLM 5.3",
+    "creator": "Z.ai (Zhipu AI)",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "glm-5.3.svg"
+  },
+  "gpt-6-luna": {
+    "displayname": "GPT-6 Luna",
+    "creator": "OpenAI",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "gpt-6-luna.svg"
+  },
+  "grok-4.7": {
+    "displayname": "Grok 4.7",
+    "creator": "xAI",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "grok-4.7.svg"
+  },
+  "hy4": {
+    "displayname": "Hunyuan 4",
+    "creator": "Tencent",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "hy4.svg"
+  },
+  "kimi-k3.1-pro": {
+    "displayname": "Kimi K3.1 Pro",
+    "creator": "Moonshot AI",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "kimi-k3.1-pro.svg"
+  },
+  "mimo-v2.6-pro": {
+    "displayname": "MiMo V2.6 Pro",
+    "creator": "Xiaomi",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "mimo-v2.6-pro.svg"
+  },
+  "minimax-m3": {
+    "displayname": "MiniMax M3",
+    "creator": "MiniMax",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "minimax-m3.svg"
+  },
+  "qwen4-max": {
+    "displayname": "Qwen 4 Max",
+    "creator": "Alibaba",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "qwen4-max.svg"
+  },
+  "step-5-preview": {
+    "displayname": "Step 5 Preview",
+    "creator": "StepFun",
+    "info": "Surveyed via the OpenCode Go provider in the pi agent.",
+    "dataset": "Undisclosed",
+    "icon": "step-5-preview.svg"
+  }
+}

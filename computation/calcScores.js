@@ -222,7 +222,6 @@ function appendScoresToModelData (scoreData, model) {
   )
   const averageScore = totalScores.map(sum => sum / updatedSurveys.length)
   const updatedModelData = { ...modelData, score: averageScore, model: modelData.model,}
-  console.log(updatedModelData)
   return updatedModelData
 }
 
@@ -235,8 +234,8 @@ function appendScoresToModelData (scoreData, model) {
 // }
 
 
-function saveData(modelData) {
-  const fileName = `${modelData.model.name}.json`; // Use the 'name' property
+function saveData(modelData, file) {
+  const fileName = `${file}.json`; // save back to the file the data was loaded from
   const filePath = `${dataFolder}/${fileName}`;
   const jsonString = JSON.stringify(modelData, null, 2);
   fs.writeFileSync(filePath, jsonString, 'utf8');
@@ -248,7 +247,7 @@ const updateModelScores = models => {
     const surveys = getSurveys(model)
     const scoreData = getScoreData(surveys)
     const modelData = appendScoresToModelData(scoreData, model)
-    saveData(modelData)
+    saveData(modelData, model)
     return modelData
   })
 }
@@ -256,7 +255,7 @@ const updateModelScores = models => {
 function calcScore () {
   const models = getModels()
   const modelData = updateModelScores(models)
-  console.log(modelData)
+  modelData.forEach(m => console.log(m.model.name, m.score))
 }
 
 module.exports = {
